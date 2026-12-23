@@ -1,33 +1,22 @@
-# SyncFlow bèta
+# isuri bèta
 
-Dit is de officiële downloadplaats voor testversies van SyncFlow. SyncFlow
-wisselt bestanden en privéklembordtekst versleuteld uit tussen Android, Linux
-en Windows, rechtstreeks via het lokale netwerk of via internet.
+Met isuri wissel je bestanden en privéklembordtekst versleuteld uit tussen Android, Linux en Windows. Dat kan rechtstreeks via je lokale netwerk of via internet.
 
 ## Downloaden
 
-Open **Releases** aan de rechterkant van deze pagina en kies de nieuwste
-vooruitgave:
+Open [de releases van isuri](https://github.com/stijndemaeyer87-sys/isuri-releases/releases) en kies bij de nieuwste bèta het bestand voor je apparaat.
 
-- **Windows:** `SyncFlow-Setup-<versie>.exe`
-- **Ubuntu/Debian:** `syncflow_<versie>_amd64.deb`
-- **Fedora:** `syncflow-<versie>-1.x86_64.rpm`
+- **Android** — het bestand met de extensie `.apk`
+- **Windows** — het installatieprogramma met de extensie `.exe`
+- **Ubuntu en Debian** — het pakket met de extensie `.deb`
+- **Fedora** — het pakket met de extensie `.rpm`
 
-Android wordt hier toegevoegd zodra de definitieve ondertekensleutel veilig is
-ingesteld. Tot dan gebruiken Android-testers de besloten testinstallatie.
+Bij eerdere uitgaven kan de oude naam SyncFlow nog in de bestandsnaam of de pakketbeheerder staan. Bestaande downloadlinks blijven bruikbaar. Behoud je huidige installatie en je gegevens wanneer je bijwerkt.
 
-## Belangrijk
+## Veilig testen
 
-Dit is bètasoftware. Maak een back-up van belangrijke bestanden en gebruik voor
-de eerste tests een aparte synchronisatiemap. Windows kan bij deze vroege bèta
-nog waarschuwen dat de uitgever onbekend is; publieke codeondertekening volgt.
-
-De broncode en geheime serverinstellingen staan niet in deze openbare
-downloadrepository. Controleer na het downloaden de SHA-256-checksums in de
-releasebeschrijving.
+Maak een back-up van belangrijke bestanden en gebruik voor je eerste tests een aparte synchronisatiemap. Controleer de SHA-256-controlesom van je download aan de hand van de gegevens bij de release. Windows kan waarschuwen dat de uitgever onbekend is.
 
 ## Feedback
 
-Meld een probleem via het supportkanaal dat bij de testuitnodiging is vermeld.
-Vermeld het platform, de SyncFlow-versie en wat je vlak voor de fout deed. Deel
-nooit koppelcodes, wachtwoorden of privébestanden.
+Meld problemen via het supportkanaal uit je testuitnodiging. Vermeld het platform, de versie van isuri en wat je vlak voor de fout deed. Deel nooit koppelcodes, wachtwoorden of privébestanden.
